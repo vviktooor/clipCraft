@@ -8,7 +8,7 @@
   <img alt="status: active" src="https://img.shields.io/badge/status-active-20C9B0?style=flat-square&labelColor=121B2B">
   <img alt="stack: Python · OpenAI · AssemblyAI" src="https://img.shields.io/badge/stack-Python%20%C2%B7%20OpenAI%20%C2%B7%20AssemblyAI-3267E9?style=flat-square&labelColor=121B2B">
   <a href="../../actions/workflows/ci.yml"><img alt="CI" src="../../actions/workflows/ci.yml/badge.svg"></a>
-  <img alt="license: public" src="https://img.shields.io/badge/license-public-526077?style=flat-square&labelColor=121B2B">
+  <img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-526077?style=flat-square&labelColor=121B2B">
 </p>
 
 **Desktop app that turns text into a narrated video with AI-generated images.**
@@ -66,6 +66,7 @@ This README is available in English (default) and [Polish](README.pl.md). Interf
 | `clipcraft/locales/` | `en.json` and `pl.json` |
 | `tests/` | Unit tests |
 | `docs/screenshots/` | Screenshots from the running app |
+| `docs/` | Markdown docs in English; `docs/pl/` in Polish |
 
 ## Tests and quality
 
@@ -81,13 +82,20 @@ python3 -m unittest discover -s tests
 | Tests | PASS (9/9) | 2026-11-25 |
 | Screenshots | PASS (real app under Xvfb, EN and PL) | 2026-11-25 |
 | Full generation | NOT VERIFIED (needs paid OpenAI and AssemblyAI keys) | 2026-11-25 |
+| `repo_check.py` (WR gate) | PASS | 2026-11-30 |
 
 ## Credits
 
 [@oscie57](https://github.com/oscie57): [TikTok Voice TTS](https://github.com/oscie57/tiktok-voice).
 
+## Documentation
+
+- [Deployment](docs/deployment.md): requirements, keys, install, verify, roll back.
+- [User guide](docs/user-guide.md)
+- [Technical guide](docs/technical-guide.md)
+
 ## License
 
-No licence file: all rights reserved. Ask before reusing the code. Author: WR.
+Code under the [MIT License](LICENSE); documentation and screenshots under [CC BY 4.0](LICENSE-DOCS.md). Author: WR.
 
 Found a bug or have an idea? [Open an issue](../../issues).
