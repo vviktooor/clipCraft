@@ -5,3 +5,10 @@ output/
 *.mp4
 *.mp3
 .env
+
+# Claude and work files stay local (WR standard)
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+WORKLOG.md
+reports/
